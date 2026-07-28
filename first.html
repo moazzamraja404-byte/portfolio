@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My First Web Page</title>
+
+    <link rel="icon" type="image/png" href="image.png">
+
+    <link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+
+   <div class="logo">
+    <span>M</span>
+</div>
+
+    <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Skills</a>
+        <a href="#">Contact</a>
+    </div>
+
+</nav>
+
+<div class="container">
+
+<h1>Hello! I am Moazzam Raja</h1>
+
+<h2>Course: Web Design Internship</h2>
+
+<p>
+I am a B.Com student. I am interested in web designing and cyber security.
+</p>
+
+<h3>About Me</h3>
+
+<p>
+My name is Moazzam Raja. I love learning new computer skills.
+I want to become a professional graphic designer and web developer.
+</p>
+
+<h3>My Skills</h3>
+
+<ul>
+<li>Frontend Web Developer</li>
+<li>Graphic Designer</li>
+<li>HTML / CSS / JavaScript</li>
+</ul>
+
+<h3>My Goals</h3>
+
+<ol>
+<li>Become a professional Cybersecurity Expert.</li>
+<li>Master Ethical Hacking and Penetration Testing.</li>
+<li>Become an expert in Digital Forensics.</li>
+<li>Become a Threat Intelligence Analyst.</li>
+<li>Build a successful professional career in Cybersecurity.</li>
+</ol>
+
+<h3>Education Details</h3>
+
+<table>
+    <tr>
+        <th>Qualification</th>
+        <th>Institution</th>
+        <th>Status</th>
+    </tr>
+
+    <tr>
+        <td>B.Com</td>
+        <td>SNS COLLAGE HAJIPUR</td>
+        <td>5 SEM</td>
+    </tr>
+
+    <tr>
+        <td>Web Design Internship</td>
+        <td>Sabal Intern</td>
+        <td>Completed</td>
+    </tr>
+
+</table>
+
+<h3>Contact Me</h3>
+
+<form class="contact-form" id="contactForm">
+
+<div class="row">
+
+<div class="field">
+<label>First Name</label>
+<input
+type="text"
+id="name"
+placeholder="First Name">
+</div>
+
+<div class="field">
+<label>Last Name</label>
+<input type="text" id="lastName" placeholder="Last Name">
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="field">
+<label>Email</label>
+<input
+type="email"
+id="email"
+placeholder="Email Address">
+</div>
+
+<div class="field">
+<label>Phone Number</label>
+<input type="tel" id="phone" placeholder="Phone Number">
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="field">
+<label>Password</label>
+<input type="password" placeholder="Password">
+</div>
+
+<div class="field">
+<label>Date of Birth</label>
+<input type="date">
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="field">
+<label>Gender</label>
+<select>
+<option>Select Gender</option>
+<option>Male</option>
+<option>Female</option>
+<option>Other</option>
+</select>
+</div>
+
+<div class="field">
+<label>City</label>
+<select>
+<option>Select City</option>
+<option>Saran</option>
+<option>Patna</option>
+<option>Vaishali</option>
+<option>Delhi</option>
+</select>
+</div>
+
+</div>
+
+<div class="field">
+<label>Address</label>
+<textarea rows="3" placeholder="Full Address"></textarea>
+</div>
+
+<div class="field">
+<label>Skills</label>
+
+<div class="check-group">
+<label><input type="checkbox"> HTML</label>
+<label><input type="checkbox"> CSS</label>
+<label><input type="checkbox"> JavaScript</label>
+<label><input type="checkbox"> UI/UX</label>
+</div>
+
+</div>
+
+<div class="field">
+<label>Message</label>
+<textarea
+id="message"
+rows="5"
+placeholder="Write your message">
+</textarea>
+</div>
+
+<button
+type="button"
+onclick="validateForm()">
+Submit Form
+</button>
+<p id="result"></p>
+</form>
+
+<div style="margin-top:30px;">
+    <a class="btn" href="https://www.instagram.com/" target="_blank">
+        Visit My Instagram
+    </a>
+</div>
+
+<p>
+<strong>Thank you</strong> for visiting my webpage.<br>
+<em>Have a nice day!</em>
+</p>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
